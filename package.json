@@ -1,0 +1,1 @@
+{"name":"pocket-pulse","version":"1.0.0","private":true,"type":"module","engines":{"node":">=20"},"scripts":{"start":"node server/index.js","dev":"node --watch server/index.js","check":"node scripts/check.js"},"dependencies":{"express":"^4.21.2","cors":"^2.8.5","dotenv":"^16.6.1","express-rate-limit":"^7.5.1"}}

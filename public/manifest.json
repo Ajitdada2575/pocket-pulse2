@@ -1,0 +1,16 @@
+{
+  "name": "Pocket Pulse",
+  "short_name": "Pocket Pulse",
+  "description": "Feel cricket moments and catch up when you look.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#101014",
+  "icons": [
+    {"src":"/icons/pulse-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"/icons/pulse-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},
+    {"src":"/icons/pulse.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}

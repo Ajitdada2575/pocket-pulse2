@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pocket-pulse
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: AI_MODEL
+        value: claude-sonnet-5-5
+      - key: NODE_VERSION
+        value: "22.16.0"
